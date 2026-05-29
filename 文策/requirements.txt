@@ -1,0 +1,7 @@
+PyQt6>=6.5
+openai>=1.0
+python-docx>=0.8
+python-pptx>=0.6.21
+torch>=2.0
+transformers>=4.30
+sentence-transformers>=2.0

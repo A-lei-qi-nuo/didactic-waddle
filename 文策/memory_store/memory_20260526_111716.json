@@ -1,0 +1,18 @@
+{
+  "doc_name": "",
+  "created_at": "2026-05-26T11:17:16.005458",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好",
+      "timestamp": "2026-05-26T11:17:19.950193"
+    }
+  ],
+  "display_log": [
+    {
+      "role": "user",
+      "text": "你好",
+      "timestamp": "2026-05-26T11:17:19.950201"
+    }
+  ]
+}

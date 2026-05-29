@@ -1,0 +1,471 @@
+QMainWindow {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 #eef6ff, stop:1 #dfe8ff);
+    color: #0f172a;
+}
+
+#topToolbar {
+    background: rgba(255, 255, 255, 0.96);
+    border: none;
+    border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+    padding: 12px 16px;
+}
+
+QToolButton, QPushButton {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    padding: 8px 12px;
+    min-height: 32px;
+}
+
+QToolButton:hover, QPushButton:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+}
+
+QToolButton:disabled, QPushButton:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+}
+
+QWidget#leftPanel, QWidget#centerPanel, QWidget#rightPanel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+QWidget#leftPanel {
+    padding: 12px;
+}
+
+QWidget#centerPanel {
+    padding: 14px;
+}
+
+QWidget#rightPanel {
+    padding: 12px;
+}
+
+QTabWidget#sideTabs {
+    background: transparent;
+    border: none;
+}
+
+QTabWidget#sideTabs::pane {
+    background: #ffffff;
+    border: none;
+}
+
+QTabBar::tab {
+    background: #f8fafc;
+    color: #475569;
+    padding: 10px 14px;
+    border: none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-right: 4px;
+    font-size: 12px;
+}
+
+QTabBar::tab:selected {
+    background: #ffffff;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+QSplitter::handle {
+    background: rgba(37, 99, 235, 0.15);
+    width: 8px;
+}
+
+QLineEdit, QTextEdit, QTextBrowser, QListWidget, QComboBox, QGroupBox, QFrame {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border-color: #2563eb;
+}
+
+QListWidget::item:selected, QMenu::item:selected {
+    background: #dbeafe;
+    color: #1e3a5f;
+}
+
+QStatusBar {
+    background: transparent;
+    color: #475569;
+    padding: 8px 14px;
+    border-top: 1px solid rgba(37, 99, 235, 0.08);
+}
+
+QMenu {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+QMenu::item {
+    padding: 8px 16px;
+}
+
+QMenu::item:selected {
+    background: #eff6ff;
+    color: #1e3a5f;
+}
+
+QLabel#uploadHintLabel {
+    color: #64748b;
+    font-size: 11px;
+    font-style: italic;
+}
+
+QFrame#uploadArea {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 #eff6ff, stop:1 #dbeafe);
+    border: 2px dashed #3b82f6;
+    border-radius: 16px;
+    padding: 14px;
+}
+
+QLabel#docTitleLabel {
+    font-size: 15px;
+    color: #0f172a;
+}
+
+QLabel#paraCountLabel {
+    color: #475569;
+    font-size: 12px;
+}
+
+QPushButton#sendBtn {
+    background: #1e40af;
+    color: white;
+    min-width: 70px;
+    min-height: 46px;
+}
+
+QPushButton#newSessionBtn, QPushButton#loadSessionBtn, QPushButton#deleteSessionBtn,
+QPushButton#selectAllSessionsBtn, QPushButton#aiGenerateTasksBtn, QPushButton#addTaskBtn,
+QPushButton#saveSnapshotBtn, QPushButton#refreshStatsBtn, QPushButton#applyPendingBtn,
+QPushButton#previewPendingBtn, QPushButton#exportBtn {
+    background: #1e40af;
+    color: white;
+}
+
+QPushButton#loadSessionBtn {
+    background: #0ea5e9;
+}
+
+QPushButton#deleteSessionBtn, QPushButton#rejectActionsBtn {
+    background: #dc2626;
+    color: white;
+}
+
+QPushButton#clearCompletedTasksBtn, QPushButton#chatClearBtn {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+QPushButton#exportBtn {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+}
+
+QPushButton#previewPendingBtn {
+    background: #2563eb;
+    color: white;
+}
+
+QLineEdit#taskInput, QLineEdit#localModelPathInput, QLineEdit#apiKeyInput, QLineEdit#modelInput {
+    border: 1px solid #3b82f6;
+    border-radius: 10px;
+    padding: 8px 10px;
+    background: #ffffff;
+}
+
+QComboBox#taskFilterCombo, QComboBox#modeCombo, QComboBox#modelCombo, QComboBox#engineCombo {
+    border-radius: 10px;
+    padding: 8px 10px;
+    background: #f8fafc;
+}
+
+QListWidget#taskList, QListWidget#versionList, QListWidget#sessionListWidget {
+    background: #fafbfc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 6px;
+    font-size: 12px;
+}
+
+QTextBrowser#chatDisplay, QTextEdit#docDisplay, QTextEdit#chatInput, QTextBrowser#statsDisplay {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 14px;
+    background: #f8fbff;
+}
+
+QTextBrowser#chatDisplay {
+    background: #f5f9ff;
+}
+
+QTextBrowser#statsDisplay {
+    background: #fafbfc;
+}
+
+QLabel#taskStatsLabel, QLabel#pendingCountLabel {
+    color: #475569;
+    font-size: 12px;
+}
+
+QPushButton#quickCommandBtn1, QPushButton#quickCommandBtn2, QPushButton#quickCommandBtn3,
+QPushButton#quickCommandBtn4, QPushButton#quickCommandBtn5 {
+    background: #eff6ff;
+    color: #1e3a5f;
+    border: 1px solid #dbeafe;
+}
+
+
+QLineEdit#taskInput, QLineEdit#localModelPathInput, QLineEdit#apiKeyInput, QLineEdit#modelInput {
+    border: 1px solid #3b82f6;
+    border-radius: 5px;
+    padding: 5px 8px;
+}
+
+QComboBox#taskFilterCombo, QComboBox#modeCombo, QComboBox#modelCombo, QComboBox#engineCombo {
+    border-radius: 10px;
+    padding: 6px 10px;
+    background: #f8fafc;
+}
+
+QListWidget#taskList, QListWidget#versionList, QListWidget#sessionListWidget {
+    background: #fafbfc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 2px;
+    font-size: 11px;
+}
+
+QTextBrowser#chatDisplay, QTextEdit#docDisplay, QTextEdit#chatInput, QTextBrowser#statsDisplay {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 12px;
+    background: #ffffff;
+}
+
+QTextBrowser#chatDisplay {
+    background: #f8fafc;
+}
+
+QTextBrowser#statsDisplay {
+    background: #fafbfc;
+}
+
+QTabWidget#sideTabs::pane {
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    background: white;
+}
+
+QTabBar::tab {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 6px 12px;
+    border: 1px solid #e2e8f0;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    font-size: 11px;
+}
+
+QTabBar::tab:selected {
+    background: white;
+    color: #1e3a5f;
+    font-weight: bold;
+}
+
+QPushButton#newSessionBtn, QPushButton#loadSessionBtn, QPushButton#deleteSessionBtn,
+QPushButton#selectAllSessionsBtn, QPushButton#clearCompletedTasksBtn,
+QPushButton#aiGenerateTasksBtn, QPushButton#saveSnapshotBtn,
+QPushButton#refreshStatsBtn, QPushButton#exportBtn, QPushButton#chatClearBtn,
+QPushButton#applyPendingBtn, QPushButton#previewPendingBtn,
+QPushButton#rejectActionsBtn, QPushButton#uploadDocxBtn,
+QPushButton#quickCommandBtn1, QPushButton#quickCommandBtn2,
+QPushButton#quickCommandBtn3, QPushButton#quickCommandBtn4,
+QPushButton#addTaskBtn {
+    border-radius: 6px;
+    padding: 6px 12px;
+    min-height: 30px;
+}
+
+QPushButton#newSessionBtn, QPushButton#selectAllSessionsBtn,
+QPushButton#loadSessionBtn, QPushButton#aiGenerateTasksBtn,
+QPushButton#addTaskBtn {
+    background: #1e3a5f;
+    color: white;
+}
+
+QPushButton#loadSessionBtn {
+    background: #0ea5e9;
+}
+
+QPushButton#deleteSessionBtn {
+    background: #dc2626;
+}
+
+QPushButton#selectAllSessionsBtn {
+    background: #1e40af;
+}
+
+QPushButton#saveSnapshotBtn, QPushButton#refreshStatsBtn {
+    background: #1e3a5f;
+    color: white;
+}
+
+QPushButton#exportBtn {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+}
+
+QPushButton#clearCompletedTasksBtn, QPushButton#chatClearBtn {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+QPushButton#rejectActionsBtn {
+    background: #dc2626;
+    color: white;
+}
+
+QPushButton#previewPendingBtn {
+    background: #2563eb;
+    color: white;
+}
+
+QPushButton#sendBtn {
+    background: #1e3a5f;
+    min-width: 60px;
+    min-height: 50px;
+}
+
+QFrame#findBar {
+    background: #f0f9ff;
+    border-bottom: 1px solid #bae6fd;
+    padding: 4px;
+}
+
+QLineEdit#findInput, QLineEdit#replaceInput {
+    padding: 4px 8px;
+    border: 1px solid #93c5fd;
+    border-radius: 4px;
+    min-width: 200px;
+}
+
+QPushButton#findBtn, QPushButton#replaceBtn, QPushButton#allReplaceBtn, QPushButton#closeFindBtn,
+QPushButton#settingsOkBtn, QPushButton#settingsCancelBtn, QPushButton#settingsBrowseBtn,
+QPushButton#historyLoadBtn, QPushButton#historySelectAllBtn, QPushButton#historyDeleteBtn,
+QPushButton#historyCloseBtn, QPushButton#diffCloseBtn {
+    border-radius: 6px;
+    padding: 8px 24px;
+}
+
+QPushButton#findBtn, QPushButton#settingsOkBtn, QPushButton#historyLoadBtn {
+    background: #1e3a5f;
+    color: white;
+}
+
+QPushButton#replaceBtn {
+    background: #059669;
+    color: white;
+}
+
+QPushButton#allReplaceBtn {
+    background: #b45309;
+    color: white;
+}
+
+QPushButton#closeFindBtn, QPushButton#settingsCancelBtn, QPushButton#historyCloseBtn, QPushButton#diffCloseBtn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+QPushButton#historySelectAllBtn {
+    background: #1d4ed8;
+    color: white;
+}
+
+QPushButton#historyDeleteBtn {
+    background: #dc2626;
+    color: white;
+}
+
+QPushButton#quickCommandBtn1, QPushButton#quickCommandBtn2, QPushButton#quickCommandBtn3, QPushButton#quickCommandBtn4 {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+    border-radius: 4px;
+    padding: 3px 6px;
+    font-size: 9px;
+}
+
+QLabel#docTitleLabel, QLabel#agentTitleLabel {
+    color: #1e3a5f;
+    font-weight: bold;
+}
+
+QLabel#paraCountLabel, QLabel#quickLabel {
+    color: #64748b;
+    font-size: 10px;
+}
+
+QLabel#uploadHintLabel {
+    color: #64748b;
+    font-size: 10px;
+    font-style: italic;
+}
+
+QFrame#uploadArea {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #eff6ff, stop:1 #dbeafe);
+    border: 2px dashed #3b82f6;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+QListWidget#taskList::item, QListWidget#versionList::item, QListWidget#sessionListWidget::item {
+    padding: 6px 4px;
+    border-bottom: 1px solid #f1f5f9;
+    border-radius: 3px;
+    margin: 1px 0;
+    color: #1e293b;
+}
+
+QListWidget#sessionListWidget::item:selected, QListWidget#taskList::item:selected, QListWidget#versionList::item:selected {
+    background: #dbeafe;
+    color: #1e3a5f;
+}
+
+QListWidget#taskList::item:hover, QListWidget#versionList::item:hover, QListWidget#sessionListWidget::item:hover {
+    background: #eff6ff;
+}
+
+QTextBrowser#chatDisplay, QTextEdit#docDisplay, QTextEdit#chatInput, QTextBrowser#statsDisplay {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 12px;
+    background: #ffffff;
+}
+
+QTextBrowser#chatDisplay {
+    background: #f8fafc;
+}
+
+QTextBrowser#statsDisplay {
+    background: #fafbfc;
+}

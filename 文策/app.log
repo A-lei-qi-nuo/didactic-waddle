@@ -1,0 +1,118 @@
+2026-05-22 10:31:50 INFO 无痕对话模式下关闭窗口，不保存历史
+2026-05-22 11:46:37 WARNING 尝试发送消息但未配置API Key
+2026-05-22 11:46:38 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_114625.json
+2026-05-22 16:57:50 WARNING 尝试发送消息但未配置API Key
+2026-05-22 16:57:51 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_165737.json
+2026-05-22 16:59:31 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-22 16:59:37 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_165926.json
+2026-05-22 16:59:40 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_165926.json
+2026-05-22 17:00:21 INFO Saved config to c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:00:45 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-22 17:01:02 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_165940.json
+2026-05-22 17:01:15 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_165940.json
+2026-05-22 17:01:59 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:02:14 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-22 17:02:22 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_170159.json
+2026-05-22 17:22:54 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:25:44 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:25:58 INFO 知识库已保存: c:\Users\是\Desktop\ai课\knowledge_base.json
+2026-05-22 17:26:40 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_172544.json
+2026-05-22 17:36:28 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:36:35 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_173628.json
+2026-05-22 17:39:04 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:39:31 INFO 知识库已保存: c:\Users\是\Desktop\ai课\knowledge_base.json
+2026-05-22 17:39:50 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_173917.json
+2026-05-22 17:42:38 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:43:12 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_174238.json
+2026-05-22 17:44:41 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-22 17:46:04 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-22 17:46:16 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260522_174441.json
+2026-05-22 17:47:05 INFO 无痕对话模式下关闭窗口，不保存历史
+2026-05-26 08:45:24 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 08:45:46 INFO 知识库已保存: c:\Users\是\Desktop\ai课\knowledge_base.json
+2026-05-26 08:46:28 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 08:46:40 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_084619.json
+2026-05-26 08:46:48 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 08:47:11 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_084619.json
+2026-05-26 08:47:35 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 08:48:26 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_084619.json
+2026-05-26 08:49:08 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 08:49:13 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_084619.json
+2026-05-26 09:21:59 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 09:22:08 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_092159.json
+2026-05-26 09:48:23 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 09:49:13 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 09:51:17 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_094851.json
+2026-05-26 10:00:04 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 10:00:25 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_094851.json
+2026-05-26 10:30:29 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_094851.json
+2026-05-26 10:30:38 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 11:17:15 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 11:17:21 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-26 11:17:21 ERROR API请求不可重试错误: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '5848148f-349f-9a9f-9a17-fb9296f3e935'}
+2026-05-26 11:17:23 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_111716.json
+2026-05-26 11:24:42 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 11:24:47 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-26 11:24:47 ERROR API请求不可重试错误: Error code: 403 - {'error': {'code': '', 'message': 'This token has no access to model qwen3.5-omni-plus-2026-03-15 (request id: 202605260324473956815588268d9d6sO77P0X1)', 'type': 'new_api_error'}}
+2026-05-26 11:32:36 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 11:32:42 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:42 INFO Retrying request to /chat/completions in 0.452800 seconds
+2026-05-26 11:32:43 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:43 INFO Retrying request to /chat/completions in 0.891523 seconds
+2026-05-26 11:32:45 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:45 ERROR API请求不可重试错误: Error code: 503 - {'error': {'code': 'model_not_found', 'message': 'No available channel for model qwen3.5-omni-plus-2026-03-15. Please try switching to another model or contact support for assistance (request id: 202605260332454281871688268d9d6gwP3Mv0L)', 'type': 'new_api_error'}}
+2026-05-26 11:32:55 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:55 INFO Retrying request to /chat/completions in 0.381839 seconds
+2026-05-26 11:32:57 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:57 INFO Retrying request to /chat/completions in 0.880861 seconds
+2026-05-26 11:32:58 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-05-26 11:32:58 ERROR API请求不可重试错误: Error code: 503 - {'error': {'code': 'model_not_found', 'message': 'No available channel for model gpt-5-mini. Please try switching to another model or contact support for assistance (request id: 2026052603325984664138268d9d6gMvDOKWN)', 'type': 'new_api_error'}}
+2026-05-26 11:37:28 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-26 11:37:35 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 11:37:38 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260526_113728.json
+2026-05-28 14:32:39 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 14:32:58 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-28 14:32:58 ERROR API请求不可重试错误: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'e87611b4-cfd1-9da0-8daf-db9a4d1af5ee'}
+2026-05-28 14:33:34 INFO Saved config to c:\Users\是\Desktop\ai课\config.json
+2026-05-28 14:33:38 INFO HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-28 14:33:38 ERROR API请求不可重试错误: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '8d6a658e-6c87-92ee-a85b-61ab3537dfbd'}
+2026-05-28 14:33:55 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_143239.json
+2026-05-28 14:37:00 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 14:37:05 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-28 14:37:05 ERROR API请求不可重试错误: Error code: 403 - {'error': {'message': '预扣费额度失败, 用户剩余额度: \xa5123.665744, 需要预扣费额度: \xa5175.000000 (request id: 202605280637052837456978268d9d6W1RRVJkB)', 'type': 'new_api_error', 'param': '', 'code': 'insufficient_user_quota'}}
+2026-05-28 14:37:36 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-28 14:37:36 ERROR API请求不可重试错误: Error code: 403 - {'error': {'message': '预扣费额度失败, 用户剩余额度: \xa5123.665744, 需要预扣费额度: \xa5175.000000 (request id: 202605280637366720591778268d9d6lC6q5clA)', 'type': 'new_api_error', 'param': '', 'code': 'insufficient_user_quota'}}
+2026-05-28 14:42:37 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 14:42:48 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-28 14:42:48 ERROR API请求不可重试错误: Error code: 403 - {'error': {'message': '预扣费额度失败, 用户剩余额度: \xa5123.665744, 需要预扣费额度: \xa5175.000000 (request id: 202605280642479490887898268d9d6rXmObk0E)', 'type': 'new_api_error', 'param': '', 'code': 'insufficient_user_quota'}}
+2026-05-28 14:43:02 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 14:43:09 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_144237.json
+2026-05-28 14:44:34 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_144237.json
+2026-05-28 14:46:31 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 14:46:36 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-28 14:46:36 ERROR API请求不可重试错误: Error code: 403 - {'error': {'message': '预扣费额度失败, 用户剩余额度: \xa5122.665744, 需要预扣费额度: \xa5175.000000 (request id: 202605280646365585104638268d9d6gtRMiOMo)', 'type': 'new_api_error', 'param': '', 'code': 'insufficient_user_quota'}}
+2026-05-28 14:46:45 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 14:46:46 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_144631.json
+2026-05-28 14:56:50 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 14:59:40 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_145645.json
+2026-05-28 15:01:52 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 15:02:02 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_145645.json
+2026-05-28 15:02:38 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 15:02:53 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_145645.json
+2026-05-28 16:58:07 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 17:19:30 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_165807.json
+2026-05-28 17:43:19 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 17:48:42 INFO Retrying request to /chat/completions in 0.488519 seconds
+2026-05-28 17:48:50 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 17:48:54 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_174319.json
+2026-05-28 20:11:07 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-28 20:11:27 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 20:11:33 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_201107.json
+2026-05-28 20:11:53 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260528_201107.json
+2026-05-29 08:42:52 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-29 08:45:40 INFO Loaded config from c:\Users\是\Desktop\ai课\config.json
+2026-05-29 08:46:04 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-29 08:46:06 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260529_084540.json
+2026-05-29 08:50:06 INFO HTTP Request: POST https://api.gemai.cc/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-29 08:50:16 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260529_084540.json
+2026-05-29 10:43:50 INFO 会话已保存: c:\Users\是\Desktop\ai课\chat_history\chat_20260529_084540.json

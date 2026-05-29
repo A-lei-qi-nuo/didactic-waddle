@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文策 · 智能文档编辑Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- 顶部导航栏 -->
+        <header class="top-nav">
+            <div class="nav-brand">
+                <span class="logo-icon">📝</span>
+                <span class="logo-text">文策 · DocEdit Agent</span>
+            </div>
+            <div class="nav-center">
+                <span id="docNameLabel" class="doc-name">未加载文档</span>
+                <span id="modelLabel" class="model-tag"></span>
+                <span id="knowledgeLabel" class="knowledge-tag">知识库: 0</span>
+                <span id="memoryLabel" class="memory-tag">记忆: 0</span>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-btn" id="uploadBtn" title="上传DOCX (Ctrl+O)">
+                    <span class="btn-icon">📤</span>
+                    <span class="btn-text">上传</span>
+                </button>
+                <button class="nav-btn" id="manageBtn" title="管理知识库">
+                    <span class="btn-icon">📚</span>
+                    <span class="btn-text">管理</span>
+                </button>
+                <button class="nav-btn" id="importBtn" title="导入知识库">
+                    <span class="btn-icon">📥</span>
+                    <span class="btn-text">导入</span>
+                </button>
+                <button class="nav-btn" id="newChatBtn" title="新对话 (Ctrl+N)">
+                    <span class="btn-icon">💬</span>
+                    <span class="btn-text">新对话</span>
+                </button>
+                <button class="nav-btn" id="settingsBtn" title="设置">
+                    <span class="btn-icon">⚙️</span>
+                    <span class="btn-text">设置</span>
+                </button>
+                <div class="nav-dropdown">
+                    <button class="nav-btn dropdown-toggle">
+                        <span class="btn-icon">☰</span>
+                        <span class="btn-text">更多</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <button class="dropdown-item" id="saveBtn">保存 (Ctrl+S)</button>
+                        <button class="dropdown-item" id="saveAsBtn">另存为</button>
+                        <button class="dropdown-item" id="historyBtn">历史记录</button>
+                        <button class="dropdown-item" id="findBtn">查找 (Ctrl+F)</button>
+                        <button class="dropdown-item" id="statsBtn">统计</button>
+                        <button class="dropdown-item" id="undoBtn">撤销 (Ctrl+Z)</button>
+                        <button class="dropdown-item" id="resetBtn">重置文档</button>
+                        <button class="dropdown-item" id="snapshotBtn">保存快照</button>
+                    </div>
+                </div>
+                <label class="incognito-toggle">
+                    <input type="checkbox" id="incognitoCheck">
+                    <span class="toggle-label">无痕对话</span>
+                </label>
+            </div>
+        </header>
+
+        <!-- 查找/替换栏 -->
+        <div id="findBar" class="find-bar hidden">
+            <div class="find-bar-content">
+                <input type="text" id="findInput" class="find-input" placeholder="查找关键词...">
+                <button class="find-action-btn" id="findActionBtn">查找</button>
+                <input type="text" id="replaceInput" class="find-input" placeholder="替换为...">
+                <button class="find-action-btn" id="replaceBtn">替换</button>
+                <button class="find-action-btn" id="replaceAllBtn">全部替换</button>
+                <button class="find-close-btn" id="closeFindBtn">✕</button>
+            </div>
+        </div>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 左侧边栏 -->
+            <aside class="left-sidebar">
+                <div class="sidebar-tabs">
+                    <button class="sidebar-tab active" data-tab="sessions">会话</button>
+                    <button class="sidebar-tab" data-tab="tasks">任务</button>
+                    <button class="sidebar-tab" data-tab="versions">版本</button>
+                    <button class="sidebar-tab" data-tab="stats">统计</button>
+                </div>
+                <div class="sidebar-content">
+                    <!-- 会话列表 -->
+                    <div id="sessionsTab" class="tab-panel active">
+                        <div class="panel-section">
+                            <div class="section-header">会话列表</div>
+                            <div id="sessionList" class="session-list"></div>
+                            <div class="panel-actions">
+                                <button class="panel-btn" id="newSessionBtn">新对话</button>
+                                <button class="panel-btn" id="loadSessionBtn">加载</button>
+                                <button class="panel-btn panel-btn-danger" id="deleteSessionBtn">删除</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 任务管理 -->
+                    <div id="tasksTab" class="tab-panel">
+                        <div class="panel-section">
+                            <div class="task-input-row">
+                                <input type="text" id="taskInput" class="task-input" placeholder="输入新任务...">
+                                <button class="task-add-btn" id="addTaskBtn">+</button>
+                            </div>
+                            <div class="task-filter-row">
+                                <select id="taskFilter" class="task-filter">
+                                    <option value="全部">全部</option>
+                                    <option value="待处理">待处理</option>
+                                    <option value="进行中">进行中</option>
+                                    <option value="已完成">已完成</option>
+                                </select>
+                            </div>
+                            <div id="taskList" class="task-list"></div>
+                            <div class="task-stats" id="taskStats">任务: 0 | 待0 | 进行0 | 完0</div>
+                            <div class="panel-actions">
+                                <button class="panel-btn" id="clearCompletedBtn">清除已完成</button>
+                                <button class="panel-btn" id="aiGenerateTasksBtn">AI生成</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 版本快照 -->
+                    <div id="versionsTab" class="tab-panel">
+                        <div class="panel-section">
+                            <div class="section-header">版本快照</div>
+                            <div id="versionList" class="version-list"></div>
+                            <button class="panel-btn full-width" id="saveSnapshotBtn">保存当前快照</button>
+                        </div>
+                    </div>
+
+                    <!-- 统计信息 -->
+                    <div id="statsTab" class="tab-panel">
+                        <div class="panel-section">
+                            <div class="stats-display" id="statsDisplay">
+                                <p class="stats-placeholder">上传文档后显示统计信息</p>
+                            </div>
+                            <button class="panel-btn full-width" id="refreshStatsBtn">刷新统计</button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- 中间文档区 -->
+            <section class="center-panel">
+                <div class="doc-header">
+                    <h3 class="doc-title">文档编辑区</h3>
+                    <span id="paraCountLabel" class="para-count"></span>
+                </div>
+                <div class="upload-area" id="uploadArea">
+                    <button class="upload-btn" id="uploadDocxBtn">上传DOCX文档</button>
+                    <span class="upload-hint">或将.docx文件拖放到此处</span>
+                </div>
+                <div class="doc-editor" id="docDisplay" contenteditable="true" data-placeholder="文档内容将在此显示..."></div>
+                <div class="edit-actions">
+                    <button class="edit-btn edit-btn-primary" id="applyPendingBtn">应用修改</button>
+                    <button class="edit-btn" id="previewPendingBtn">预览修改</button>
+                    <span id="pendingCountLabel" class="pending-count">待处理: 0</span>
+                    <button class="edit-btn edit-btn-danger" id="rejectAllBtn">拒绝</button>
+                </div>
+            </section>
+
+            <!-- 右侧对话区 -->
+            <aside class="right-sidebar">
+                <div class="chat-header">
+                    <h3 class="chat-title">文策对话</h3>
+                    <div class="chat-actions">
+                        <div class="export-dropdown">
+                            <button class="chat-action-btn" id="exportBtn">导出</button>
+                            <div class="export-menu hidden" id="exportMenu">
+                                <button class="export-item" id="exportTxtBtn">导出为 TXT</button>
+                                <button class="export-item" id="exportHtmlBtn">导出为 HTML</button>
+                                <button class="export-item" id="exportPdfBtn">导出文档为 PDF</button>
+                            </div>
+                        </div>
+                        <button class="chat-action-btn" id="clearChatBtn" title="清空当前对话">清空</button>
+                    </div>
+                </div>
+
+                <div class="chat-controls">
+                    <div class="control-row">
+                        <label class="control-label">模式:</label>
+                        <select id="modeSelect" class="control-select">
+                            <option value="文档写作">文档写作</option>
+                            <option value="问题咨询">问题咨询</option>
+                            <option value="创意写作">创意写作</option>
+                            <option value="学习辅助">学习辅助</option>
+                        </select>
+                    </div>
+                    <div class="control-row">
+                        <label class="control-label">模型:</label>
+                        <input type="text" id="modelInput" class="control-input" list="modelList" value="qwen3.5-omni-plus-2026-03-15">
+                        <datalist id="modelList">
+                            <option value="qwen3.5-omni-plus-2026-03-15">
+                            <option value="gpt-5-mini">
+                            <option value="raptor-mini">
+                        </datalist>
+                    </div>
+                    <div class="control-row">
+                        <label class="control-label">调用:</label>
+                        <select id="engineSelect" class="control-select">
+                            <option value="api">OpenAI API</option>
+                            <option value="local">本地模型</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="chat-display" id="chatDisplay"></div>
+
+                <div class="quick-commands">
+                    <span class="quick-label">快捷:</span>
+                    <button class="quick-btn" data-cmd="请对全文进行润色优化">润色全文</button>
+                    <button class="quick-btn" data-cmd="请检查并修正全文语法错误">修正语法</button>
+                    <button class="quick-btn" data-cmd="请分析并优化文档结构">优化结构</button>
+                    <button class="quick-btn" data-cmd="请为文档生成摘要">生成摘要</button>
+                    <button class="quick-btn" data-cmd="请提取文档中的关键数据，并以JSON格式输出，标注每条数据所在段落。">提取数据</button>
+                </div>
+
+                <div class="chat-input-area">
+                    <textarea id="chatInput" class="chat-input" placeholder="输入编辑指令或问题..." rows="3"></textarea>
+                    <div class="input-actions">
+                        <button class="send-btn" id="sendBtn">发送</button>
+                        <button class="cancel-btn hidden" id="cancelBtn">取消请求</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- 状态栏 -->
+        <footer class="status-bar">
+            <span id="statusText" class="status-text">就绪 - 上传DOCX文档，开始智能编辑</span>
+        </footer>
+    </div>
+
+    <!-- 设置弹窗 -->
+    <div id="settingsModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">设置</h3>
+                <button class="modal-close" id="closeSettingsBtn">&#10005;</button>
+            </div>
+            <div class="modal-body">
+                <div class="settings-section">
+                    <h4 class="section-title">API配置</h4>
+                    <div class="form-group">
+                        <label class="form-label">API Key:</label>
+                        <input type="password" id="apiKeyInput" class="form-input" placeholder="输入API Key">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">模型:</label>
+                        <input type="text" id="settingsModelInput" class="form-input" placeholder="模型名称">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">温度: <span id="tempValue">0.7</span></label>
+                        <input type="range" id="tempSlider" class="form-slider" min="0" max="20" value="7">
+                    </div>
+                </div>
+                <div class="settings-section">
+                    <h4 class="section-title">本地模型配置</h4>
+                    <div class="form-group">
+                        <label class="form-checkbox">
+                            <input type="checkbox" id="useLocalModel">
+                            <span>启用本地模型调用</span>
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">本地模型目录:</label>
+                        <div class="input-with-btn">
+                            <input type="text" id="localModelPath" class="form-input" placeholder="本地模型路径">
+                            <button class="browse-btn" id="browseModelBtn">浏览</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="saveSettingsBtn">确定</button>
+                <button class="modal-btn modal-btn-secondary" id="cancelSettingsBtn">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 历史记录弹窗 -->
+    <div id="historyModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">历史对话记录</h3>
+                <button class="modal-close" id="closeHistoryBtn">&#10005;</button>
+            </div>
+            <div class="modal-body">
+                <div id="historyList" class="history-list"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="loadHistoryBtn">加载选中</button>
+                <button class="modal-btn modal-btn-danger" id="deleteHistoryBtn">删除选中</button>
+                <button class="modal-btn modal-btn-secondary" id="closeHistoryModalBtn">关闭</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 知识库管理弹窗 -->
+    <div id="knowledgeModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3 class="modal-title">知识库管理</h3>
+                <button class="modal-close" id="closeKnowledgeBtn">&#10005;</button>
+            </div>
+            <div class="modal-body">
+                <div class="knowledge-layout">
+                    <div class="knowledge-list-panel">
+                        <div id="knowledgeList" class="knowledge-list"></div>
+                    </div>
+                    <div class="knowledge-preview-panel">
+                        <div class="preview-header">内容预览</div>
+                        <div id="knowledgePreview" class="knowledge-preview"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn modal-btn-danger" id="removeKnowledgeBtn">移除选中</button>
+                <button class="modal-btn modal-btn-danger" id="clearKnowledgeBtn">清空知识库</button>
+                <button class="modal-btn modal-btn-secondary" id="closeKnowledgeModalBtn">关闭</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 预览弹窗 -->
+    <div id="previewModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="previewTitle">预览</h3>
+                <button class="modal-close" id="closePreviewBtn">&#10005;</button>
+            </div>
+            <div class="modal-body">
+                <div id="previewContent" class="preview-content"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn modal-btn-secondary" id="closePreviewModalBtn">关闭</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 待处理动作选择弹窗 -->
+    <div id="pendingActionsModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3 class="modal-title">选择要应用的修改</h3>
+                <button class="modal-close" id="closePendingModalBtn">&#10005;</button>
+            </div>
+            <div class="modal-body">
+                <div id="pendingActionsList" class="pending-actions-list"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="selectAllPendingBtn">全选</button>
+                <button class="modal-btn" id="togglePendingBtn">反选</button>
+                <button class="modal-btn modal-btn-primary" id="applySelectedBtn">应用选中</button>
+                <button class="modal-btn modal-btn-secondary" id="cancelPendingBtn">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 隐藏的文件输入 -->
+    <input type="file" id="docxFileInput" accept=".docx" style="display:none">
+    <input type="file" id="knowledgeFileInput" accept=".docx,.pptx,.txt" multiple style="display:none">
+
+    <!-- 第三方库 -->
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
